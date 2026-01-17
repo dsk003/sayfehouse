@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Am I in an Abusive Relationship? | Sayfe House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Quick Exit Button - Always visible -->
+    <button id="quick-exit" class="quick-exit" title="Click to quickly leave this page">
+        <span class="exit-icon">✕</span>
+        <span class="exit-text">Quick Exit</span>
+    </button>
+
+    <div class="container">
+        <!-- Welcome Screen -->
+        <section id="welcome-screen" class="screen active">
+            <div class="welcome-content">
+                <div class="logo">
+                    <img src="logo.png" alt="Sayfe House" class="logo-image">
+                </div>
+                <h1>Am I in an Abusive Relationship?</h1>
+                <p class="subtitle">A private, confidential self-assessment</p>
+                
+                <div class="welcome-card">
+                    <p>This assessment is designed to help you reflect on patterns in your relationship. Your answers are completely private and are not stored or sent anywhere. This assessment is as accurate as you are honest in your answers.</p>
+                    <p>There are <strong>25 questions</strong> and it takes about <strong>8 minutes</strong> to complete.</p>
+                </div>
+
+                <div class="safety-notice">
+                    <div class="safety-icon">🛡️</div>
+                    <div class="safety-text">
+                        <strong>Your safety matters.</strong> Use the "Quick Exit" button at any time to immediately leave this page. Consider using private/incognito browsing mode.
+                    </div>
+                </div>
+
+                <button id="start-btn" class="btn primary">Begin Assessment</button>
+                
+                <p class="disclaimer">This assessment is for educational purposes only and is not a substitute for professional advice.</p>
+            </div>
+        </section>
+
+        <!-- Question Screen -->
+        <section id="question-screen" class="screen">
+            <div class="page-header">
+                <img src="logo.png" alt="Sayfe House" class="header-logo">
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <span class="progress-text" id="progress-text">Question 1 of 15</span>
+            </div>
+
+            <div class="question-container">
+                <div class="question-number" id="question-number">01</div>
+                <h2 class="question-text" id="question-text"></h2>
+                
+                <div class="answers-container" id="answers-container">
+                    <!-- Answers will be dynamically inserted -->
+                </div>
+            </div>
+
+            <div class="navigation">
+                <button id="prev-btn" class="btn secondary" disabled>← Previous</button>
+                <button id="next-btn" class="btn primary" disabled>Next →</button>
+            </div>
+        </section>
+
+        <!-- Results Screen -->
+        <section id="results-screen" class="screen">
+            <div class="page-header">
+                <img src="logo.png" alt="Sayfe House" class="header-logo">
+            </div>
+            <div class="results-content">
+                <div class="results-header">
+                    <h1>Your Results</h1>
+                    <p class="results-subtitle">Based on your responses</p>
+                </div>
+
+                <div class="results-card" id="results-card">
+                    <div class="result-indicator" id="result-indicator"></div>
+                    <h2 class="result-title" id="result-title"></h2>
+                    <p class="result-description" id="result-description"></p>
+                </div>
+
+                <div class="key-findings" id="key-findings">
+                    <h3>Assessment by Area</h3>
+                    <ul id="findings-list"></ul>
+                </div>
+
+                <div class="resources-section">
+                    <h3>Resources & Support</h3>
+                    <div class="resources-grid">
+                        <a href="https://calendly.com/atikaaahluwalia" target="_blank" rel="noopener" class="resource-card">
+                            <div class="resource-icon">📅</div>
+                            <div class="resource-info">
+                                <strong>Book a Session with Atikaa</strong>
+                                <span>Schedule a confidential session with Atikaa Ahluwalia, intimate partner violence survivor and founder, Sayfe House.</span>
+                            </div>
+                        </a>
+                        <a href="https://www.instagram.com/sayfehouse/" target="_blank" rel="noopener" class="resource-card">
+                            <div class="resource-icon">🏠</div>
+                            <div class="resource-info">
+                                <strong>Join our Sayfe House</strong>
+                                <span>Follow us on Instagram</span>
+                            </div>
+                        </a>
+                        <a href="https://chat.whatsapp.com/DaplhcpaUskJ5mSViBFTVw" target="_blank" rel="noopener" class="resource-card">
+                            <div class="resource-icon">💬</div>
+                            <div class="resource-info">
+                                <strong>WhatsApp Support Group</strong>
+                                <span>Request to join Sayfe House on WhatsApp</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="results-actions">
+                    <button id="retake-btn" class="btn secondary">Take Assessment Again</button>
+                </div>
+
+                <p class="results-disclaimer">
+                    Remember: This assessment is a starting point for reflection, not a diagnosis. 
+                    If you're concerned about your safety, please reach out to a trusted person or one of the resources above.
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
